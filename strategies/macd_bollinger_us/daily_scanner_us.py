@@ -15,9 +15,15 @@ def main():
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     universe = pd.read_csv(UNIVERSE_CSV)
     spy_df = load_benchmark("SPY")
-    latest_spy = spy_df.iloc[-1]
+    
+    # 直接從 SPY 原始 Parquet 計算收盤價與 60MA，避免欄位命名差異
+    spy_raw = pd.read_parquet(os.path.join(DATA_DIR, "SPY.parquet")).sort_values("date").reset_index(drop=True)
+    spy_raw["ma60"] = spy_raw["close"].rolling(60).mean()
+    latest_spy = spy_raw.iloc[-1]
     latest_date_str = pd.Timestamp(latest_spy["date"]).strftime("%Y-%m-%d")
-    spy_bullish = bool(latest_spy["bench_bull"])
+    spy_close = float(latest_spy["close"])
+    spy_ma60 = float(latest_spy["ma60"])
+    spy_bullish = spy_close > spy_ma60
 
     records = []
     vol_map = {}
@@ -98,7 +104,7 @@ def main():
 
     print("=" * 85)
     print(f"美股 Filter_C_Stop8_Pure60_US 每日實戰訊號掃描 ({latest_date_str})")
-    print(f"大盤環境濾網 SPY ({round(float(latest_spy['close']), 2)} vs 60MA {round(float(latest_spy['bench_ma60']), 2)}): {'[多頭開啟 ON]' if spy_bullish else '[空頭關閉 OFF - 禁止開新倉]'}")
+    print(f"大盤環境濾網 SPY ({round(spy_close, 2)} vs 60MA {round(spy_ma60, 2)}): {'[多頭開啟 ON]' if spy_bullish else '[空頭關閉 OFF - 禁止開新倉]'}")
     print("=" * 85)
     if buy_df.empty:
         print("今日無符合 Pure_Top60_Vol 突破買進訊號之標的。")
