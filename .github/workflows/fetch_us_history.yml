@@ -1,0 +1,40 @@
+﻿name: Fetch US Stock Data and Run Backtest
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 22 * * 1-5'
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: 1. Fetch US Stock Parquet Data
+        run: python strategies/macd_bollinger_us/fetch_us_data.py
+
+      - name: 2. Run Signal Backtest
+        run: python strategies/macd_bollinger_us/backtest_us.py
+
+      - name: 3. Run Portfolio Simulation
+        run: python strategies/macd_bollinger_us/portfolio_simulation_us.py
+
+      - name: Commit and push Parquet & Backtest outputs
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add config/ stock_data/ output/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: 自動更新美股 Parquet 資料庫與回測結果" && git push)
