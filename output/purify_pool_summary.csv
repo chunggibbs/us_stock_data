@@ -1,0 +1,7 @@
+﻿PoolFilter,AvgEligibleStocks,TotalRet(%),CAGR(%),MDD(%),Calmar,Trades,WinRate(%),PayoffRatio
+Pure_Top60_Vol,60,248.69,19.84,-26.58,0.75,427,39.81,2.91
+[ETF基準] Buy&Hold QQQ,1,213.17,17.99,-35.12,0.51,1,100.0,
+[ETF基準] Buy&Hold SPY,1,146.56,13.97,-33.72,0.41,1,100.0,
+Pure_Beta1.1_ATR2.5,34,129.73,12.81,-25.52,0.5,292,35.27,3.18
+Baseline_All_192,188,120.2,12.12,-25.25,0.48,565,40.53,2.27
+Pure_Beta1.2_ATR3.0,25,106.27,11.06,-24.55,0.45,224,36.16,3.13
