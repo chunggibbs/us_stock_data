@@ -1,0 +1,18 @@
+{
+  "strategy": "Filter_C_Stop8_Pure60_US",
+  "updated_at": "2026-11-28 16:23:39 CST",
+  "scanned_stocks": 192,
+  "pure_pool_count": 60,
+  "total_signals": 0,
+  "total_exits_20ma": 104,
+  "market": {
+    "symbol": "SPY",
+    "market_date": "2026-11-27",
+    "is_green": false,
+    "regime_light": "🔴 紅燈（停止新買進）",
+    "spy_close": 728.32,
+    "ma60": 757.83,
+    "diff_ma60_pct": -3.89
+  },
+  "top10": []
+}
