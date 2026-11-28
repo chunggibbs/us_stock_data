@@ -1,0 +1,193 @@
+﻿股票代號,symbol,yf_symbol,英文名稱,中文名稱
+S102,PNC,PNC,PNC Financial Services,PNC 金融服務集團
+S103,ZTS,ZTS,Zoetis,碩騰股份有限公司
+S104,ADP,ADP,Automatic Data Processing,自動資料處理公司
+S105,TFC,TFC,Truist Financial,Truist金融公司
+S106,FDX,FDX,FedEx,聯邦快遞
+S107,CCI,CCI,Crown Castle,皇冠城堡國際公司
+S108,FISV,FISV,Fiserv,Fiserv Inc
+S109,CB,CB,Chubb,丘博有限公司
+S110,CSX,CSX,CSX,CSX Corp
+S111,DUK,DUK,Duke Energy,杜克能源公司
+S112,MELI,MELI,MercadoLibre,MercadoLibre Inc
+S113,SHW,SHW,Sherwin-Williams,薛文威廉
+S114,COP,COP,ConocoPhillips,康菲石油
+S115,ITW,ITW,Illinois Tool Works Inc.,伊利諾工具公司
+S116,CME,CME,CME Group Inc.,芝加哥商品期貨交易所集團
+S118,NSC,NSC,Norfolk Southern,諾福克南方公司
+S119,HCA,HCA,HCA Healthcare,HCA醫療保健公司
+S120,MRSH,MRSH,Marsh,馬什麥克倫南
+S122,COF,COF,Capital One Financial,第一資本金融公司
+S123,SO,SO,Southern,南方公司
+S124,CL,CL,Colgate-Palmolive,高露潔-棕欖公司
+S125,MRNA,MRNA,Moderna,摩德納公司
+S126,ECL,ECL,Ecolab,藝康股份有限公司
+S127,APD,APD,Air Products and Chemicals,氣體產品與化學
+S128,ICE,ICE,Intercontinental Exchange,洲際交易所
+S129,D,D,Dominion Energy,道明尼能源公司
+S130,EQIX,EQIX,Equinix,Equinix公司
+S131,ADSK,ADSK,Autodesk,歐特克
+S132,WDAY,WDAY,Workday,Workday公司
+S133,ADI,ADI,Analog Devices,亞德諾公司
+S134,TEAM,TEAM,Atlassian,Atlassian有限公司
+S136,VRTX,VRTX,Vertex Pharmaceuticals,福泰製藥公司
+S137,DOW,DOW,Dow,Dow Inc
+S139,MAR,MAR,Marriott International,萬豪國際集團(馬里蘭)
+S140,DAL,DAL,Delta Air,達美航空
+S141,TRV,TRV,Travelers,旅行者保險公司
+S142,CCL,CCL,Carnival,嘉年華集團
+S143,OXY,OXY,Occidental Petroleum,西方石油
+S144,UAL,UAL,United Airlines,聯合航空控股公司
+S146,NCLH,NCLH,Norwegian Cruise Line Holdings,挪威郵輪控股有限公司
+S147,LUV,LUV,Southwest Airlines,西南航空
+S151,XYZ,XYZ,Block,ＢＬＯＣＫ公司
+S154,PLTR,PLTR,Palantir Technologies,帕蘭提爾科技公司
+S157,ABNB,ABNB,Airbnb,愛彼迎公司
+S159,DDOG,DDOG,Datadog,ＤＡＴＡＤＯＧ　ＩＮＣ
+S171,SNPS,SNPS,Synopsys,新思科技公司
+S172,EBAY,EBAY,eBay,電子灣拍賣網站公司
+S173,NXPI,NXPI,NXP Semiconductors,恩智浦半導體股份有限公司
+S174,F,F,Ford Motor,福特汽車公司
+S175,MRVL,MRVL,Marvell,MARVELL TECHNOLOGY INC
+S178,BLNK,BLNK,Blink Charging,ＢＬＩＮＫ充電公司
+S181,HBAN,HBAN,Huntington Bancshares,ＨＵＮＴＩＮＧＴＯＮ　ＢＡＮＣＳＨＡＲＥＳ　ＩＮＣ
+S182,KHC,KHC,Kraft Heinz,ＫＲＡＦＴ　ＨＥＩＮＺ　ＣＯ／ＴＨＥ
+S183,O,O,Realty Income,ＲＥＡＬＴＹ　ＩＮＣＯＭＥ　ＣＯＲＰ
+S184,HAL,HAL,Halliburton,ＨＡＬＬＩＢＵＲＴＯＮ　ＣＯ
+S185,ALB,ALB,Albemarle,ＡＬＢＥＭＡＲＬＥ　ＣＯＲＰ
+S189,VLO,VLO,Valero Energy,ＶＡＬＥＲＯ　ＥＮＥＲＧＹ　ＣＯＲＰ
+S191,EOG,EOG,"EOG Resources, Inc.",ＥＯＧ　ＲＥＳＯＵＲＣＥＳ
+S193,MSCI,MSCI,MSCI,ＭＳＣＩ　ＩＮＣ
+S194,NRG,NRG,NRG Energy,ＮＲＧ　ＥＮＥＲＧＹ　ＩＮＣ
+S196,GD,GD,General Dynamics,通用動力公司
+S197,SLB,SLB,SLB,ＳＣＨＬＵＭＢＥＲＧＥＲ　ＬＴＤ
+S198,EW,EW,Edwards Lifesciences,ＥＤＷＡＲＤＳ　ＬＩＦＥＳＣＩＥＮＣＥＳ　ＣＯＲＰ
+S200,ON,ON,ON Semiconductor,ON SEMICONDUCTOR
+S202,FTNT,FTNT,Fortinet,FORTINET INC
+S203,GIS,GIS,General Mills,GENERAL MILLS INC
+S204,TSN,TSN,Tyson Foods,TYSON FOODS INC-CL A
+S206,GNRC,GNRC,Generac,GENERAC HOLDINGS INC
+S209,ADM,ADM,Archer-Daniels-Midland,ARCHER-DANIELS-MIDLAND CO
+S210,CMI,CMI,Cummins,CUMMINS INC
+S211,PCAR,PCAR,PACCAR,PACCAR INC
+S214,SMCI,SMCI,Super Micro Computer,美超微電腦公司
+S215,HPQ,HPQ,HP,惠普
+S216,TSM,TSM,TSMC(ADR),台積電
+S217,PANW,PANW,Palo Alto,PALO ALTO NETWORK
+S219,SOLV,SOLV,Solventum,SOLVENTUM CORP-W/I
+S220,NVO,NVO,Novo Nordisk,諾和諾德公司
+S221,DELL,DELL,Dell,戴爾科技公司
+S222,ARM,ARM,Arm,安謀控股公開有限公司
+S223,AFRM,AFRM,Affirm Holdings,AFFIRM控股公司
+S224,PBR,PBR,Petroleo Brasileiro,巴西石油公司
+S225,VST,VST,Vistra,維斯達能源公司
+S001,AAPL,AAPL,Apple,蘋果公司
+S002,MSFT,MSFT,Microsoft,微軟
+S003,AMZN,AMZN,Amazon,亞馬遜公司
+S004,GOOGL,GOOGL,Alphabet - Class A Common Stock,ＡＬＰＨＡＢＥＴ公司
+S005,GOOG,GOOG,Alphabet - Class C Capital Stock,ＡＬＰＨＡＢＥＴ公司
+S006,META,META,Meta,臉書
+S007,TSLA,TSLA,Tesla,特斯拉公司
+S008,BRK.B,BRK-B,Berkshire Hathaway - Class B,波克夏海瑟威公司
+S009,V,V,Visa,威士卡
+S010,JPM,JPM,JPMorgan Chase,摩根大通銀行
+S011,JNJ,JNJ,Johnson & Johnson,嬌生公司
+S012,WMT,WMT,Walmart,沃爾瑪公司
+S013,UNH,UNH,UnitedHealth,聯合健康集團
+S014,MA,MA,Mastercard,萬事達卡
+S015,NVDA,NVDA,NVIDIA,微狄亞視訊
+S016,HD,HD,Home Depot,家得寶
+S017,BAC,BAC,Bank of America,美國銀行
+S018,DIS,DIS,Disney,華特迪士尼公司
+S019,PG,PG,Procter & Gamble,寶僑公司
+S020,PYPL,PYPL,PayPal,Paypal控股有限公司
+S021,ASML,ASML,ASML Holding,艾司摩爾控股公司
+S022,CMCSA,CMCSA,Comcast,康卡斯特
+S024,VZ,VZ,Verizon Communications,威瑞森電信公司
+S025,KO,KO,Coca-Cola,可口可樂
+S026,ADBE,ADBE,Adobe,奧多比系統公司
+S027,INTC,INTC,Intel,英特爾
+S028,T,T,AT&T,AT&T公司
+S029,ORCL,ORCL,Oracle,甲骨文公司
+S030,PFE,PFE,Pfizer,輝瑞大藥廠股份有限公司
+S031,NFLX,NFLX,Netflix,網飛公司
+S032,CSCO,CSCO,Cisco,思科－Ｔ
+S033,ABT,ABT,Abbott,亞培
+S034,CVX,CVX,Chevron,雪佛龍
+S035,NKE,NKE,NIKE,耐吉
+S036,ABBV,ABBV,AbbVie,艾伯維藥品有限公司
+S037,PEP,PEP,PepsiCo,百事可樂
+S038,CRM,CRM,Salesforce,人力資源網公司
+S039,MRK,MRK,Merck,默克藥廠
+S040,WFC,WFC,Wells Fargo,富國銀行
+S041,UPS,UPS,UPS,聯合包裹服務公司
+S042,LLY,LLY,Eli Lilly,禮來公司
+S043,ACN,ACN,Accenture,埃森哲有限公司
+S044,TMO,TMO,Thermo Fisher Scientific,賽默飛世爾科技有限公司
+S045,DHR,DHR,Danaher,丹納赫集團
+S046,AVGO,AVGO,Broadcom,博通公司
+S047,MCD,MCD,McDonald's,麥當勞公司
+S048,MDT,MDT,Medtronic,美敦力公司
+S049,TXN,TXN,Texas Instruments,德州儀器公司
+S050,TMUS,TMUS,T-Mobile US,T-Mobile美國公司
+S051,COST,COST,Costco,好市多
+S052,HON,HON,Honeywell,漢威聯合國際公司
+S053,MS,MS,Morgan Stanley,摩根士丹利
+S054,C,C,Citigroup,花旗集團
+S055,QCOM,QCOM,QUALCOMM,高通公司
+S056,LIN,LIN,Linde,Linde PLC
+S057,PM,PM,Philip Morris International Inc.,菲利浦莫里斯國際公司
+S058,UNP,UNP,Union Pacific,聯合太平洋公司
+S059,NEE,NEE,NextEra Energy,NextEra Energy Inc
+S060,BMY,BMY,Bristol-Myers Squibb,必治妥施貴寶公司
+S061,CHTR,CHTR,Charter Communications,Charter通訊公司
+S062,LOW,LOW,Lowe's,羅威
+S063,AMGN,AMGN,Amgen Inc.,安進公司
+S064,SCHW,SCHW,Charles Schwab,嘉信理財
+S065,SBUX,SBUX,Starbucks,星巴克
+S066,BA,BA,Boeing,波音公司
+S067,BLK,BLK,BlackRock,貝萊德公司
+S068,CAT,CAT,Caterpillar,卡特彼勒公司
+S069,IBM,IBM,IBM,國際商業機器公司
+S070,RTX,RTX,RTX,雷神科技公司
+S071,GS,GS,Goldman Sachs,高盛集團
+S072,AXP,AXP,American Express,美國運通
+S073,AMAT,AMAT,Applied Materials,應用材料
+S074,DE,DE,Deere,迪爾
+S075,MMM,MMM,3M,3M
+S076,GE,GE,GE Aerospace,奇異公司
+S077,AMT,AMT,American Tower,美國電塔
+S078,CVS,CVS,CVS Health,CVS Health Corp
+S079,LMT,LMT,Lockheed Martin,洛克希德馬丁
+S080,INTU,INTU,Intuit,直覺公司
+S081,EL,EL,Estee Lauder,雅詩蘭黛
+S082,TGT,TGT,Target,目標百貨公司
+S083,ISRG,ISRG,Intuitive Surgical,直覺外科公司
+S084,BKNG,BKNG,Booking Holdings,繽客控股公司
+S085,MU,MU,Micron,美光科技公司
+S086,SYK,SYK,Stryker,史賽克
+S087,ELV,ELV,Elevance Health,安森公司
+S088,NOW,NOW,ServiceNow,ServiceNow Inc
+S089,AMD,AMD,AMD,超微半導體公司
+S090,SPGI,SPGI,S&P Global,標準普爾全球公司
+S091,FIS,FIS,Fidelity National Information Services,富達全國資訊服務
+S092,USB,USB,U.S. Bancorp,美國合眾銀行
+S093,CI,CI,Cigna Group,信諾集團
+S094,MO,MO,Altria Group,高特利集團
+S096,LRCX,LRCX,Lam Research,科林研發股份有限公司
+S097,MDLZ,MDLZ,Mondelez International,億滋國際
+S098,TJX,TJX,TJX,TJX公司
+S099,PLD,PLD,Prologis,普洛斯
+S100,GM,GM,General Motors,通用汽車公司
+S101,GILD,GILD,Gilead Sciences,吉利德科學公司
+S226,CEG,CEG,Constellation,星座能源公司
+S227,GLW,GLW,Corning,康寧公司
+S228,APP,APP,Applovin,APPLOVIN公司
+S229,VALE,VALE,Vale S.A.,淡水河谷
+S230,DUOL,DUOL,Duolingo,多鄰國公司
+S232,SNDK,SNDK,Sandisk,晟碟公司（德拉瓦州）
+S236,LITE,LITE,Lumentum,魯門特姆控股公司
+S238,OPI,OPI,Office Properties Income Trust,辦公室房地產收益信託
+S240,STX,STX,Seagate,希捷科技控股公開有限公司
+S241,WDC,WDC,Western Digital,威騰電子公司
+S242,AMKR,AMKR,Amkor,艾克爾國際科技股份有限公司
