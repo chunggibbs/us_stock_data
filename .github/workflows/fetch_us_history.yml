@@ -1,15 +1,16 @@
-﻿name: Fetch US Stock Data and Run Backtest
+name: Fetch US Stock Data and Run Daily Scanner
 
 on:
-  workflow_dispatch:
   schedule:
+    # 台灣時間週二至週六 06:30 自動執行 (UTC 22:30 週一至週五)
     - cron: '30 22 * * 1-5'
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build-and-backtest:
+  build-and-scan:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -23,18 +24,15 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: 1. Fetch US Stock Parquet Data
+      - name: 1. Update US Stock Parquet Data
         run: python strategies/macd_bollinger_us/fetch_us_data.py
 
-      - name: 2. Run Signal Backtest
-        run: python strategies/macd_bollinger_us/backtest_us.py
+      - name: 2. Run Daily Pure60 Signal Scanner
+        run: python strategies/macd_bollinger_us/daily_scanner_us.py
 
-      - name: 3. Run Portfolio Simulation
-        run: python strategies/macd_bollinger_us/portfolio_simulation_us.py
-
-      - name: Commit and push Parquet & Backtest outputs
+      - name: 3. Commit and push Parquet & Daily Signals
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add config/ stock_data/ output/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: 自動更新美股 Parquet 資料庫與回測結果" && git push)
+          git add stock_data/ config/ output/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: 每日更新美股 Parquet 與 Pure60 選股訊號" && git push)
