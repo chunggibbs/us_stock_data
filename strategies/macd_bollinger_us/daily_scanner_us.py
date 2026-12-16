@@ -2,6 +2,7 @@ import os
 import sys
 import json
 from datetime import datetime, timezone, timedelta
+
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 import pandas as pd
@@ -13,13 +14,32 @@ from backtest_us import (
 STOP_LOSS_PCT = -0.08
 TOP_VOL_COUNT = 60
 
+
+def normalize_parquet_df(df: pd.DataFrame) -> pd.DataFrame:
+    """確保日期欄位統一轉為 Timestamp、移除空值、按日期排序並去重。"""
+    if df.empty or "date" not in df.columns:
+        return df
+    df = df.copy()
+    df["date"] = pd.to_datetime(df["date"], errors="coerce")
+    df = (
+        df.dropna(subset=["date", "close"])
+        .sort_values("date")
+        .drop_duplicates(subset=["date"], keep="last")
+        .reset_index(drop=True)
+    )
+    return df
+
+
 def main():
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     universe = pd.read_csv(UNIVERSE_CSV)
     spy_df = load_benchmark("SPY")
-    
-    spy_raw = pd.read_parquet(os.path.join(DATA_DIR, "SPY.parquet")).sort_values("date").reset_index(drop=True)
+
+    # 1. 讀取並強制整理 SPY.parquet
+    spy_path = os.path.join(DATA_DIR, "SPY.parquet")
+    spy_raw = normalize_parquet_df(pd.read_parquet(spy_path))
     spy_raw["ma60"] = spy_raw["close"].rolling(60).mean()
+
     latest_spy = spy_raw.iloc[-1]
     latest_date_str = pd.Timestamp(latest_spy["date"]).strftime("%Y-%m-%d")
     spy_close = float(latest_spy["close"])
@@ -27,6 +47,7 @@ def main():
     spy_bullish = bool(spy_close > spy_ma60)
     diff_ma60_pct = ((spy_close / spy_ma60) - 1.0) * 100 if spy_ma60 > 0 else 0.0
 
+    # 2. 逐檔掃描美股
     records = []
     vol_map = {}
 
@@ -34,7 +55,8 @@ def main():
         p_path = os.path.join(DATA_DIR, f"{symbol}.parquet")
         if not os.path.exists(p_path):
             continue
-        df = pd.read_parquet(p_path)
+
+        df = normalize_parquet_df(pd.read_parquet(p_path))
         if len(df) < 65:
             continue
 
@@ -62,6 +84,7 @@ def main():
             "exit_ma20_3d": bool(last_row["exit_ma20_3d"])
         })
 
+    # 3. 動態篩選波動率前 60 名
     sorted_vols = sorted(vol_map.items(), key=lambda x: x[1], reverse=True)
     top60_symbols = {sym for sym, _ in sorted_vols[:TOP_VOL_COUNT]}
     vol_rank_lookup = {sym: idx + 1 for idx, (sym, _) in enumerate(sorted_vols)}
@@ -106,7 +129,7 @@ def main():
     buy_df.to_csv(os.path.join(OUTPUT_DIR, "today_signals.csv"), index=False, encoding="utf-8-sig")
     exit_df.to_csv(os.path.join(OUTPUT_DIR, "today_exits_20ma.csv"), index=False, encoding="utf-8-sig")
 
-    # 輸出給 gibbs-market-watch 儀表板讀取的 JSON
+    # 4. 輸出給 gibbs-market-watch 儀表板讀取的 JSON
     tw_tz = timezone(timedelta(hours=8))
     now_tw = datetime.now(tw_tz).strftime("%Y-%m-%d %H:%M:%S CST")
     top10_list = []
@@ -149,6 +172,7 @@ def main():
     print(f"美股 Filter_C_Stop8_Pure60_US 每日實戰訊號掃描 ({latest_date_str})")
     print(f"大盤環境濾網 SPY ({round(spy_close, 2)} vs 60MA {round(spy_ma60, 2)}): {'[多頭開啟 ON]' if spy_bullish else '[空頭關閉 OFF - 禁止開新倉]'}")
     print("=" * 85)
+
 
 if __name__ == "__main__":
     main()
