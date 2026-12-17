@@ -1,9 +1,6 @@
 name: Fetch US Stock Data and Run Daily Scanner
 
 on:
-  schedule:
-    # 台灣時間週二至週六 06:30 自動執行 (UTC 22:30 週一至週五)
-    - cron: '30 22 * * 1-5'
   workflow_dispatch:
 
 permissions:
