@@ -1,18 +1,18 @@
 {
   "strategy": "Filter_C_Stop8_Pure60_US",
-  "updated_at": "2026-12-17 10:37:03 CST",
+  "updated_at": "2026-12-17 22:09:34 CST",
   "scanned_stocks": 192,
   "pure_pool_count": 60,
   "total_signals": 0,
-  "total_exits_20ma": 104,
+  "total_exits_20ma": 133,
   "market": {
     "symbol": "SPY",
-    "market_date": "2026-11-27",
+    "market_date": "2026-12-16",
     "is_green": false,
     "regime_light": "🔴 紅燈（停止新買進）",
-    "spy_close": 728.32,
-    "ma60": 757.83,
-    "diff_ma60_pct": -3.89
+    "spy_close": 696.15,
+    "ma60": 748.18,
+    "diff_ma60_pct": -6.95
   },
   "top10": []
 }
