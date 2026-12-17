@@ -1,4 +1,4 @@
-﻿import os
+import os
 import time
 import pandas as pd
 import yfinance as yf
@@ -7,7 +7,8 @@ EXCEL_PATH = "usstocklist.xlsx"
 UNIVERSE_CSV = "config/us_universe.csv"
 DATA_DIR = "stock_data"
 START_DATE = "2019-09-01"
-END_DATE = "2026-11-28"
+END_DATE = None  # 自動抓到最新交易日
+
 
 def prepare_universe():
     os.makedirs("config", exist_ok=True)
@@ -21,6 +22,7 @@ def prepare_universe():
     valid.to_csv(UNIVERSE_CSV, index=False, encoding="utf-8-sig")
     print(f"[INFO] 已清洗並輸出 {len(valid)} 檔美股清單至 {UNIVERSE_CSV}")
     return valid
+
 
 def download_one(symbol: str, yf_symbol: str):
     out_path = os.path.join(DATA_DIR, f"{symbol}.parquet")
@@ -37,13 +39,14 @@ def download_one(symbol: str, yf_symbol: str):
         df.columns = [c.lower() for c in df.columns]
         df["date"] = pd.to_datetime(df["date"]).dt.tz_localize(None)
         df = df[["date", "open", "high", "low", "close", "volume"]].dropna()
-        df = df.sort_values("date").reset_index(drop=True)
+        df = df.sort_values("date").drop_duplicates(subset=["date"], keep="last").reset_index(drop=True)
         
         df.to_parquet(out_path, index=False)
         return True
     except Exception as e:
         print(f"[ERROR] {symbol} 下載失敗: {e}")
         return False
+
 
 def main():
     universe = prepare_universe()
@@ -61,6 +64,7 @@ def main():
         time.sleep(0.15)
         
     print(f"[DONE] 全部完成！成功下載 {success_cnt}/{len(universe)} 檔美股 Parquet。")
+
 
 if __name__ == "__main__":
     main()
