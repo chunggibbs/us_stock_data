@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-24",
+  "as_of_date": "2026-12-28",
   "maturity_date": "2027-02-19",
   "cleanup_reminder_date": "2027-02-20",
   "is_expired": false,
@@ -9,20 +9,20 @@
   "received_stock": true,
   "assigned_stock": "INTC",
   "strike_price": 92.952,
-  "current_price": 57.07,
+  "current_price": 58.44,
   "shares_5u": 535,
-  "cash_remainder_usd": 166.19,
-  "payout_value_usd": 30698.64,
-  "loss_usd": -19301.36,
-  "loss_pct": -38.6,
+  "cash_remainder_usd": 170.18,
+  "payout_value_usd": 31435.58,
+  "loss_usd": -18564.42,
+  "loss_pct": -37.13,
   "closes": {
-    "MU": 760.19,
-    "LITE": 632.33,
-    "INTC": 57.07
+    "MU": 746.26,
+    "LITE": 633.54,
+    "INTC": 58.44
   },
   "perf_vs_initial_pct": {
-    "MU": 71.45,
-    "LITE": 57.92,
-    "INTC": 49.12
+    "MU": 70.14,
+    "LITE": 58.03,
+    "INTC": 50.3
   }
 }
