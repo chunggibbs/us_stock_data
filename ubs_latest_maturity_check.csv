@@ -1,2 +1,2 @@
 ﻿as_of_date,maturity_date,cleanup_reminder_date,is_expired,cleanup_reminder,files_to_delete,investment_usd,received_stock,assigned_stock,strike_price,current_price,shares_5u,cash_remainder_usd,payout_value_usd,loss_usd,loss_pct,closes,perf_vs_initial_pct
-2026-12-30,2027-02-19,2027-02-20,False,,[],50000.0,True,INTC,92.952,56.57,535,164.73,30429.68,-19570.32,-39.14,"{'MU': 698.22, 'LITE': 620.41, 'INTC': 56.57}","{'MU': 65.62, 'LITE': 56.83, 'INTC': 48.69}"
+2026-12-31,2027-02-19,2027-02-20,False,,[],50000.0,True,INTC,92.952,55.52,535,161.68,29864.88,-20135.12,-40.27,"{'MU': 680.03, 'LITE': 605.44, 'INTC': 55.52}","{'MU': 63.91, 'LITE': 55.46, 'INTC': 47.78}"
